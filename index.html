@@ -1,0 +1,2411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Swastika Shikhar | Computational Finance, Financial Data Science, FinTech, Research and Creative Leadership">
+
+<title>Swastika Shikhar | Professional Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* ============================================================
+   GLOBAL DESIGN
+============================================================ */
+
+:root {
+--bg:#080b12;
+--panel:#111827;
+--panel2:#182131;
+--gold:#c6aa78;
+--gold2:#e0c99d;
+--teal:#527c7a;
+--white:#f4f1ea;
+--muted:#a6adbb;
+--line:rgba(255,255,255,.10);
+}
+
+* {
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html {
+scroll-behavior:smooth;
+}
+
+body {
+background:var(--bg);
+color:var(--white);
+font-family:"DM Sans",sans-serif;
+overflow-x:hidden;
+}
+
+a {
+color:inherit;
+text-decoration:none;
+}
+
+
+/* ============================================================
+   NAVIGATION
+============================================================ */
+
+.nav {
+height:76px;
+position:fixed;
+inset:0 0 auto;
+z-index:50;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 5.5%;
+background:rgba(8,11,18,.95);
+backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line);
+}
+
+.brand {
+font-weight:700;
+letter-spacing:3px;
+color:var(--gold2);
+font-size:19px;
+}
+
+.navlinks {
+display:flex;
+gap:25px;
+align-items:center;
+}
+
+.navlinks a {
+font-size:12px;
+color:#c4c8d0;
+}
+
+.navlinks a:hover {
+color:var(--gold2);
+}
+
+.menu-btn {
+display:none;
+background:none;
+border:1px solid var(--line);
+color:white;
+padding:8px 12px;
+border-radius:5px;
+}
+
+
+/* ============================================================
+   HERO
+============================================================ */
+
+.hero {
+min-height:720px;
+height:90vh;
+max-height:900px;
+position:relative;
+display:flex;
+align-items:center;
+padding:120px 8% 130px;
+overflow:hidden;
+
+background:
+radial-gradient(ellipse at 78% 34%,rgba(82,124,122,.36),transparent 32%),
+radial-gradient(ellipse at 68% 75%,rgba(198,170,120,.17),transparent 35%),
+linear-gradient(112deg,#080b12 5%,#111a29 55%,#182332 100%);
+}
+
+.hero:before {
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(90deg,rgba(8,11,18,.98),rgba(8,11,18,.35));
+}
+
+.hero-content {
+position:relative;
+z-index:2;
+max-width:760px;
+}
+
+.eyebrow {
+font-size:11px;
+letter-spacing:4px;
+color:var(--gold2);
+font-weight:700;
+text-transform:uppercase;
+}
+
+.hero h1 {
+font-family:"Playfair Display",serif;
+font-size:clamp(52px,8vw,100px);
+line-height:.99;
+letter-spacing:-2px;
+margin:22px 0;
+}
+
+.hero h1 span {
+color:var(--gold2);
+}
+
+.hero-sub {
+font-size:clamp(15px,2vw,19px);
+color:#d0d4dc;
+line-height:1.8;
+max-width:680px;
+}
+
+.hero-meta {
+margin-top:22px;
+color:var(--muted);
+font-size:13px;
+}
+
+.actions {
+display:flex;
+gap:13px;
+flex-wrap:wrap;
+margin-top:32px;
+}
+
+.btn {
+padding:13px 20px;
+border-radius:4px;
+font-weight:700;
+font-size:12px;
+cursor:pointer;
+display:inline-block;
+}
+
+.btn-gold {
+background:var(--gold);
+color:#11151c;
+}
+
+.btn-glass {
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.2);
+color:white;
+}
+
+
+/* ============================================================
+   COLLECTIONS
+============================================================ */
+
+main {
+padding-bottom:50px;
+}
+
+.shelf {
+padding:38px 0 8px 5.5%;
+}
+
+.shelf-head {
+display:flex;
+justify-content:space-between;
+align-items:end;
+padding-right:5.5%;
+margin-bottom:17px;
+}
+
+.shelf h2 {
+font-family:"Playfair Display",serif;
+font-size:25px;
+}
+
+.shelf-head p {
+color:var(--muted);
+font-size:11px;
+letter-spacing:1px;
+text-transform:uppercase;
+}
+
+.rail {
+display:flex;
+gap:15px;
+overflow-x:auto;
+padding:7px 5.5% 24px 0;
+scrollbar-width:thin;
+scrollbar-color:#465064 transparent;
+}
+
+.tile {
+flex:0 0 245px;
+min-height:170px;
+border:1px solid rgba(255,255,255,.08);
+border-radius:7px;
+overflow:hidden;
+cursor:pointer;
+transition:.28s;
+background:var(--panel2);
+}
+
+.tile:hover {
+transform:translateY(-7px) scale(1.025);
+border-color:rgba(198,170,120,.65);
+box-shadow:0 18px 35px rgba(0,0,0,.3);
+}
+
+.tile-art {
+height:170px;
+padding:17px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+
+.art-blue {background:linear-gradient(135deg,#354b63,#111722);}
+.art-gold {background:linear-gradient(135deg,#756044,#171820);}
+.art-teal {background:linear-gradient(135deg,#315c59,#111820);}
+.art-plum {background:linear-gradient(135deg,#55405f,#151720);}
+.art-burgundy {background:linear-gradient(135deg,#70414b,#171820);}
+.art-slate {background:linear-gradient(135deg,#526174,#151a23);}
+
+.tile-kicker {
+font-size:9px;
+letter-spacing:2px;
+color:#e3cfaa;
+text-transform:uppercase;
+}
+
+.tile h3 {
+font-family:"Playfair Display",serif;
+font-size:21px;
+line-height:1.15;
+}
+
+.tile p {
+font-size:11px;
+color:#d0d4dc;
+margin-top:6px;
+}
+
+
+/* ============================================================
+   STATISTICS
+============================================================ */
+
+.intro-band {
+margin:55px 5.5%;
+padding:34px 38px;
+background:linear-gradient(110deg,rgba(82,124,122,.18),rgba(198,170,120,.08));
+border:1px solid var(--line);
+border-radius:8px;
+display:grid;
+grid-template-columns:1.2fr 1fr;
+gap:35px;
+align-items:center;
+}
+
+.intro-band h2 {
+font:600 30px "Playfair Display",serif;
+margin-bottom:12px;
+}
+
+.intro-band p {
+color:#c0c6d0;
+line-height:1.8;
+font-size:14px;
+}
+
+.stat-grid {
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+
+.stat {
+padding:15px;
+background:rgba(8,11,18,.45);
+border:1px solid var(--line);
+border-radius:5px;
+}
+
+.stat strong {
+display:block;
+color:var(--gold2);
+font:600 25px "Playfair Display",serif;
+}
+
+.stat span {
+font-size:10px;
+color:var(--muted);
+text-transform:uppercase;
+}
+
+
+/* ============================================================
+   GENERAL SECTIONS
+============================================================ */
+
+.section {
+padding:65px 7%;
+border-top:1px solid rgba(255,255,255,.05);
+}
+
+.section-label {
+font-size:10px;
+letter-spacing:3px;
+color:var(--gold);
+text-transform:uppercase;
+}
+
+.section h2 {
+font:600 clamp(28px,4vw,42px) "Playfair Display",serif;
+margin:12px 0 17px;
+}
+
+.section-lead {
+color:#b9c0cb;
+max-width:850px;
+line-height:1.85;
+font-size:14px;
+}
+
+
+/* ============================================================
+   SKILLS
+============================================================ */
+
+.skill-groups {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin-top:28px;
+}
+
+.skillbox {
+padding:22px;
+background:var(--panel);
+border:1px solid var(--line);
+border-radius:6px;
+}
+
+.skillbox h3 {
+color:var(--gold2);
+font-size:14px;
+margin-bottom:14px;
+}
+
+.pills {
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+}
+
+.pill {
+font-size:11px;
+color:#d2d7df;
+padding:8px 10px;
+border:1px solid rgba(255,255,255,.1);
+border-radius:3px;
+}
+
+
+/* ============================================================
+   TIMELINE
+============================================================ */
+
+.timeline {
+margin-top:30px;
+border-left:1px solid rgba(198,170,120,.5);
+padding-left:25px;
+display:grid;
+gap:22px;
+}
+
+.timeline-item {
+position:relative;
+padding:2px 0 8px;
+}
+
+.timeline-item:before {
+content:"";
+position:absolute;
+left:-31px;
+top:5px;
+width:10px;
+height:10px;
+border-radius:50%;
+background:var(--gold);
+}
+
+.timeline-item h3 {
+font-size:16px;
+}
+
+.timeline-item .meta {
+font-size:11px;
+color:var(--gold2);
+margin:5px 0 8px;
+}
+
+.timeline-item p {
+font-size:13px;
+color:#b9c0cb;
+line-height:1.75;
+max-width:900px;
+}
+
+
+/* ============================================================
+   CONTACT
+============================================================ */
+
+.contact {
+background:linear-gradient(120deg,#111a29,#10151e);
+text-align:center;
+padding:75px 7%;
+}
+
+.contact p {
+color:var(--muted);
+margin:12px auto 24px;
+line-height:1.7;
+}
+
+.contact-links {
+display:flex;
+gap:12px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.contact-links a {
+border:1px solid rgba(198,170,120,.45);
+padding:12px 17px;
+border-radius:4px;
+color:var(--gold2);
+font-size:12px;
+}
+
+
+/* ============================================================
+   FOOTER
+============================================================ */
+
+footer {
+padding:24px 6%;
+display:flex;
+justify-content:space-between;
+gap:15px;
+color:#737d8d;
+font-size:10px;
+}
+
+
+/* ============================================================
+   POPUP MODAL
+============================================================ */
+
+.modal {
+display:none;
+position:fixed;
+inset:0;
+z-index:100;
+background:rgba(0,0,0,.82);
+backdrop-filter:blur(8px);
+padding:20px;
+align-items:center;
+justify-content:center;
+}
+
+.modal.open {
+display:flex;
+}
+
+.modal-panel {
+width:min(760px,100%);
+max-height:86vh;
+overflow:auto;
+background:linear-gradient(145deg,#1b2635,#10151f);
+border:1px solid rgba(198,170,120,.35);
+border-radius:9px;
+padding:34px;
+position:relative;
+}
+
+.modal-close {
+position:absolute;
+right:17px;
+top:12px;
+border:0;
+background:none;
+color:white;
+font-size:27px;
+cursor:pointer;
+}
+
+.modal-kicker {
+font-size:10px;
+letter-spacing:3px;
+color:var(--gold);
+text-transform:uppercase;
+}
+
+.modal h2 {
+font:600 31px "Playfair Display",serif;
+margin:12px 35px 15px 0;
+}
+
+.modal-body {
+white-space:pre-line;
+color:#c4cbd5;
+font-size:14px;
+line-height:1.9;
+overflow-wrap:anywhere;
+}
+
+.modal-body a {
+color:var(--gold2);
+text-decoration:underline;
+}
+
+.modal-foot {
+margin-top:20px;
+padding-top:15px;
+border-top:1px solid var(--line);
+font-size:11px;
+color:#8e99a9;
+}
+
+
+/* ============================================================
+   MOBILE RESPONSIVENESS
+============================================================ */
+
+@media(max-width:760px) {
+
+.nav {
+height:65px;
+}
+
+.navlinks {
+display:none;
+position:absolute;
+top:65px;
+left:0;
+right:0;
+padding:18px 6%;
+background:#0d121c;
+flex-direction:column;
+align-items:flex-start;
+gap:17px;
+}
+
+.navlinks.show {
+display:flex;
+}
+
+.menu-btn {
+display:block;
+}
+
+.hero {
+min-height:680px;
+height:auto;
+padding:130px 7% 150px;
+}
+
+.hero h1 {
+letter-spacing:-1px;
+}
+
+.shelf {
+padding-left:6%;
+}
+
+.tile {
+flex-basis:215px;
+}
+
+.intro-band {
+margin:35px 6%;
+padding:25px;
+grid-template-columns:1fr;
+}
+
+.skill-groups {
+grid-template-columns:1fr;
+}
+
+footer {
+flex-direction:column;
+}
+
+.modal-panel {
+padding:25px;
+}
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- ========================================================
+     NAVIGATION
+======================================================== -->
+
+<nav class="nav">
+
+<div class="brand">SS.</div>
+
+<div class="navlinks" id="navlinks">
+
+<a href="#collections">PROFILE</a>
+<a href="#journey">EXPERIENCE</a>
+<a href="#research">RESEARCH</a>
+<a href="#skills">SKILLS</a>
+<a href="#education">EDUCATION</a>
+<a href="#contact">CONTACT</a>
+
+</div>
+
+<button class="menu-btn"
+onclick="document.getElementById('navlinks').classList.toggle('show')">
+MENU
+</button>
+
+</nav>
+
+
+<!-- ========================================================
+     HERO SECTION
+======================================================== -->
+
+<header class="hero">
+
+<div class="hero-content">
+
+<div class="eyebrow">
+FINANCE · TECHNOLOGY · RESEARCH
+</div>
+
+<h1>
+Swastika<br>
+<span>Shikhar.</span>
+</h1>
+
+<p class="hero-sub">
+An interdisciplinary professional exploring the intersection
+of financial systems, technology and data, with experience
+spanning financial analysis, investment research, education,
+entrepreneurship and creative production.
+</p>
+
+<div class="hero-meta">
+London, United Kingdom |
+MSc FinTech & Finance, Distinction
+</div>
+
+<div class="actions">
+
+<a class="btn btn-gold" href="#collections">
+EXPLORE MY PROFILE →
+</a>
+
+<a class="btn btn-glass" href="#research">
+VIEW RESEARCH
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+<main id="collections">
+
+
+<!-- ========================================================
+     PROFILE COLLECTIONS
+======================================================== -->
+
+<section class="shelf">
+
+<div class="shelf-head">
+<h2>Start exploring</h2>
+<p>Choose a collection</p>
+</div>
+
+<div class="rail">
+
+<article class="tile" onclick="openModal('profile')">
+<div class="tile-art art-blue">
+<span class="tile-kicker">01 · The person</span>
+<div>
+<h3>About the profile</h3>
+<p>Background, interests and direction</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('education')">
+<div class="tile-art art-gold">
+<span class="tile-kicker">02 · Academic story</span>
+<div>
+<h3>Academic journey</h3>
+<p>Three degrees and an interdisciplinary foundation</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('finance')">
+<div class="tile-art art-teal">
+<span class="tile-kicker">03 · Professional</span>
+<div>
+<h3>Finance & technology</h3>
+<p>Analysis, data and investment research</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('creative')">
+<div class="tile-art art-plum">
+<span class="tile-kicker">04 · Creative work</span>
+<div>
+<h3>Creative experience</h3>
+<p>Fashion, grooming and production</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('research')">
+<div class="tile-art art-burgundy">
+<span class="tile-kicker">05 · Research lab</span>
+<div>
+<h3>Research & projects</h3>
+<p>Financial markets and machine learning</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('training')">
+<div class="tile-art art-slate">
+<span class="tile-kicker">06 · Early career</span>
+<div>
+<h3>Internships & training</h3>
+<p>Learning through practical projects</p>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+
+<!-- ========================================================
+     ACHIEVEMENTS
+======================================================== -->
+
+<div class="intro-band">
+
+<div>
+
+<div class="section-label">
+The numbers behind the work
+</div>
+
+<h2>Evidence, not just headlines.</h2>
+
+<p>
+Selected achievements from professional experience,
+academic projects and teaching.
+</p>
+
+</div>
+
+
+<div class="stat-grid">
+
+<div class="stat">
+<strong>85%</strong>
+<span>Students clearing 11+ grammar-school examinations</span>
+</div>
+
+<div class="stat">
+<strong>1,000+</strong>
+<span>Financial data entries processed</span>
+</div>
+
+<div class="stat">
+<strong>98%</strong>
+<span>Reported data accuracy</span>
+</div>
+
+<div class="stat">
+<strong>35%</strong>
+<span>Processing efficiency improvement</span>
+</div>
+
+</div>
+</div>
+
+
+<!-- ========================================================
+     PROFESSIONAL EXPERIENCE
+======================================================== -->
+
+<section class="shelf" id="journey">
+
+<div class="shelf-head">
+<h2>Professional chapters</h2>
+<p>Work across different disciplines</p>
+</div>
+
+<div class="rail">
+
+
+<article class="tile" onclick="openModal('balprada')">
+<div class="tile-art art-teal">
+<span class="tile-kicker">Data analysis</span>
+<div>
+<h3>Balprada Infrastructure</h3>
+<p>Data Analyst</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('pei')">
+<div class="tile-art art-gold">
+<span class="tile-kicker">Investment insights</span>
+<div>
+<h3>Private Equity Insights</h3>
+<p>Insights Analyst</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('tuition')">
+<div class="tile-art art-blue">
+<span class="tile-kicker">Education</span>
+<div>
+<h3>Prime Tuition</h3>
+<p>English Teacher · 85% 11+ success</p>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+
+<!-- ========================================================
+     CREATIVE EXPERIENCE
+======================================================== -->
+
+<section class="shelf">
+
+<div class="shelf-head">
+<h2>Creative & media experience</h2>
+<p>Production, entrepreneurship, modelling & pageantry</p>
+</div>
+
+<div class="rail">
+
+
+<article class="tile" onclick="openModal('lavistyle')">
+<div class="tile-art art-plum">
+<span class="tile-kicker">Fashion & production</span>
+<div>
+<h3>Lavistyle Production</h3>
+<p>Fashion & Ramp Walk Choreographer</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('elegance')">
+<div class="tile-art art-burgundy">
+<span class="tile-kicker">Grooming</span>
+<div>
+<h3>Elegance and Confidence</h3>
+<p>Founder & Official Groomer</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('crown')">
+<div class="tile-art art-gold">
+<span class="tile-kicker">Media & events</span>
+<div>
+<h3>Crown Times</h3>
+<p>Host & Show Director</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('pageant')">
+<div class="tile-art art-burgundy">
+<span class="tile-kicker">Modelling & pageantry</span>
+<div>
+<h3>Model & Pageant Queen</h3>
+<p>Five years of runway and pageant experience</p>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+
+<!-- ========================================================
+     INTERNSHIPS
+======================================================== -->
+
+<section class="shelf">
+
+<div class="shelf-head">
+<h2>Internships & early training</h2>
+<p>Building practical foundations</p>
+</div>
+
+<div class="rail">
+
+<article class="tile" onclick="openModal('coincent')">
+<div class="tile-art art-blue">
+<span class="tile-kicker">Machine learning</span>
+<div>
+<h3>Coincent</h3>
+<p>Trainee</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('coincentai')">
+<div class="tile-art art-teal">
+<span class="tile-kicker">Internship</span>
+<div>
+<h3>Coincent.ai</h3>
+<p>Intern</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('externs')">
+<div class="tile-art art-plum">
+<span class="tile-kicker">Internship</span>
+<div>
+<h3>Externsclub</h3>
+<p>Intern</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('academor')">
+<div class="tile-art art-slate">
+<span class="tile-kicker">Training</span>
+<div>
+<h3>Academor</h3>
+<p>Internship Trainee</p>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+
+<!-- ========================================================
+     RESEARCH
+======================================================== -->
+
+<section class="shelf" id="research">
+
+<div class="shelf-head">
+<h2>Research & analytical projects</h2>
+<p>Questions, methods and findings</p>
+</div>
+
+<div class="rail">
+
+
+<article class="tile" onclick="openModal('goldbitcoin')">
+<div class="tile-art art-gold">
+<span class="tile-kicker">Published research · UK</span>
+<div>
+<h3>Gold vs Bitcoin</h3>
+<p>Inflation hedging across market cycles</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('csr')">
+<div class="tile-art art-teal">
+<span class="tile-kicker">Literature review</span>
+<div>
+<h3>CSR Reporting</h3>
+<p>Stakeholders, accountability & growth</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('lloydsvol')">
+<div class="tile-art art-blue">
+<span class="tile-kicker">Quantitative finance</span>
+<div>
+<h3>Lloyds Bank Volatility</h3>
+<p>GARCH modelling and stock returns</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('lloydsprofit')">
+<div class="tile-art art-plum">
+<span class="tile-kicker">Financial analysis</span>
+<div>
+<h3>Lloyds Profitability</h3>
+<p>UK banking peer comparison</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('mpesa')">
+<div class="tile-art art-burgundy">
+<span class="tile-kicker">FinTech strategy</span>
+<div>
+<h3>M-Pesa in the UK</h3>
+<p>Digital payments and market entry</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('ipo')">
+<div class="tile-art art-gold">
+<span class="tile-kicker">Digital assets</span>
+<div>
+<h3>Tokenised IPOs & DeFi</h3>
+<p>Blockchain and capital markets</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('cryptoportfolio')">
+<div class="tile-art art-teal">
+<span class="tile-kicker">Portfolio research</span>
+<div>
+<h3>Crypto Portfolio Strategy</h3>
+<p>Volatility-based allocation</p>
+</div>
+</div>
+</article>
+
+
+<article class="tile" onclick="openModal('jpm')">
+<div class="tile-art art-blue">
+<span class="tile-kicker">Banking & ESG</span>
+<div>
+<h3>JPMorgan Chase</h3>
+<p>Valuation, performance & ESG</p>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+
+<!-- ========================================================
+     SKILLS
+======================================================== -->
+
+<section class="section" id="skills">
+
+<div class="section-label">Capabilities</div>
+
+<h2>Skills & tools</h2>
+
+<p class="section-lead">
+A combination of analytical, technical, communication,
+leadership and creative capabilities developed through
+academic work and varied professional experience.
+</p>
+
+
+<div class="skill-groups">
+
+<div class="skillbox">
+
+<h3>Finance & analysis</h3>
+
+<div class="pills">
+
+<span class="pill">Financial Engineering</span>
+<span class="pill">Financial Analysis</span>
+<span class="pill">Investment Research</span>
+<span class="pill">Credit Risk</span>
+<span class="pill">Portfolio Analysis</span>
+<span class="pill">Quantitative Analysis</span>
+<span class="pill">Financial Modelling</span>
+<span class="pill">Stakeholder Relations</span>
+
+</div>
+</div>
+
+
+<div class="skillbox">
+
+<h3>Technology & data</h3>
+
+<div class="pills">
+
+<span class="pill">Python</span>
+<span class="pill">Pandas</span>
+<span class="pill">NumPy</span>
+<span class="pill">Scikit-learn</span>
+<span class="pill">SQL</span>
+<span class="pill">Excel</span>
+<span class="pill">Google Colab</span>
+<span class="pill">Bloomberg</span>
+<span class="pill">SPSS</span>
+<span class="pill">EViews</span>
+<span class="pill">Machine Learning</span>
+
+</div>
+</div>
+
+
+<div class="skillbox">
+
+<h3>Communication & creative</h3>
+
+<div class="pills">
+
+<span class="pill">Teaching</span>
+<span class="pill">Mentoring</span>
+<span class="pill">Leadership</span>
+<span class="pill">Customer Service</span>
+<span class="pill">Hosting</span>
+<span class="pill">Show Direction</span>
+<span class="pill">Choreography</span>
+<span class="pill">Grooming</span>
+<span class="pill">Public Speaking</span>
+<span class="pill">Creative Direction</span>
+
+</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- ========================================================
+     ACADEMIC TIMELINE
+======================================================== -->
+
+<section class="section" id="education">
+
+<div class="section-label">Education</div>
+
+<h2>Academic journey</h2>
+
+<p class="section-lead">
+Three academic qualifications connecting technology,
+business, financial systems and international affairs.
+</p>
+
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<h3>MSc FinTech & Finance · University of Greenwich</h3>
+
+<div class="meta">
+September 2024–January 2026 · Distinction (78%)
+</div>
+
+<p>
+
+MAIN MODULES
+
+• Crypto Assets
+• Machine Learning in FinTech
+• Financial Engineering & Machine Learning
+• FinTech Banking
+• FinTech Exchange
+• Research Methods
+
+ACADEMIC LEARNINGS
+
+Developed an understanding of digital asset markets,
+blockchain-based financial systems, machine-learning
+applications in financial services and quantitative finance.
+
+Explored financial engineering techniques, financial
+institutions and exchanges, and research methodologies
+for investigating financial markets.
+
+</p>
+
+</div>
+
+
+<div class="timeline-item">
+
+<h3>Bachelor of Technology · Computer Science & Business Systems</h3>
+
+<div class="meta">
+MAKAUT · 2020–2024 · CGPA 8.9 · First Class
+</div>
+
+<p>
+
+MAIN SUBJECT AREAS
+
+• Computer Programming
+• Data Structures and Algorithms
+• Database Management Systems
+• Artificial Intelligence
+• Machine Learning
+• Cloud Computing
+• Mobile Computing
+• Computer Networks
+• Software Engineering
+• Financial Management
+• Business Strategy
+• Research Methodology
+
+ACADEMIC LEARNINGS
+
+Built a technical foundation in computer science,
+programming, computational thinking, database systems
+and emerging technologies.
+
+The business systems component introduced financial
+management, business strategy and the application of
+technology to organisational problems.
+
+</p>
+
+</div>
+
+
+<div class="timeline-item">
+
+<h3>BA · Political Science</h3>
+
+<div class="meta">
+Swami Vivekanand Subharti University · 2021–2024 · First Division
+</div>
+
+<p>
+
+MAJOR: POLITICAL SCIENCE
+
+MINOR: HINDI
+
+MAIN SUBJECT AREAS
+
+• Political Theory
+• Indian Government and Politics
+• Comparative Politics
+• International Relations
+• Geopolitics
+• Public Administration
+• India's Foreign Policy
+• Indian Constitution
+• History of Indian National Movement
+• History of Indian Culture
+• Ancient World Civilisation
+• The United Nations
+
+ACADEMIC LEARNINGS
+
+Studied political institutions, governance, international
+relations, foreign policy and geopolitical developments.
+
+Developed an understanding of how political institutions,
+international affairs and economic relationships influence
+global systems.
+
+</p>
+
+</div>
+
+
+<div class="timeline-item">
+
+<h3>Campus Leadership · MSIT</h3>
+
+<div class="meta">
+Student Leadership & Extracurricular Activities
+</div>
+
+<p>
+
+PRESIDENT — ASTRAUS CLUB
+
+Led a student club focused on dance, modelling and
+performance activities, contributing to student
+participation and creative initiatives.
+
+VICE PRESIDENT — CULTURAL CLUB
+
+Supported cultural activities, student engagement,
+event coordination and campus initiatives.
+
+</p>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- ========================================================
+     CONTACT
+======================================================== -->
+
+<section class="contact" id="contact">
+
+<div class="section-label">Open to conversations</div>
+
+<h2 style="font:600 38px 'Playfair Display',serif;margin-top:12px">
+Let's connect.
+</h2>
+
+<p>
+Interested in opportunities and conversations across
+FinTech, financial data analysis, investment research,
+computational finance and emerging technologies.
+</p>
+
+<div class="contact-links">
+
+<a href="https://www.linkedin.com/in/swastika-shikhar/"
+target="_blank" rel="noopener noreferrer">
+LINKEDIN PROFILE ↗
+</a>
+
+<a href="mailto:swastikashikhar2020@gmail.com">
+EMAIL ↗
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- ========================================================
+     FOOTER
+======================================================== -->
+
+<footer>
+
+<span>© 2026 SWASTIKA SHIKHAR</span>
+
+<span>FINANCE · TECHNOLOGY · RESEARCH</span>
+
+</footer>
+
+
+<!-- ========================================================
+     MODAL
+======================================================== -->
+
+<div class="modal" id="modal"
+onclick="if(event.target===this)closeModal()">
+
+<div class="modal-panel">
+
+<button class="modal-close" onclick="closeModal()">×</button>
+
+<div class="modal-kicker" id="modal-kicker">
+Portfolio collection
+</div>
+
+<h2 id="modal-title"></h2>
+
+<div class="modal-body" id="modal-body"></div>
+
+<div class="modal-foot">
+SWASTIKA SHIKHAR · PROFESSIONAL PORTFOLIO
+</div>
+
+</div>
+</div>
+
+
+<!-- ========================================================
+     JAVASCRIPT CONTENT
+======================================================== -->
+
+<script>
+
+const details = {
+
+
+/* ==========================================================
+   ABOUT ME
+========================================================== */
+
+profile: [
+
+"Professional profile",
+
+`I am an interdisciplinary professional with an academic
+and professional background spanning Computer Science,
+Political Science, Finance and Technology.
+
+My academic journey has involved pursuing two bachelor's
+degrees alongside one another: a B.Tech in Computer Science
+& Business Systems and a BA in Political Science, followed
+by an MSc in FinTech & Finance from the University of
+Greenwich, completed with Distinction (78%).
+
+MY PROFESSIONAL INTERESTS
+
+I am particularly interested in the intersection of
+financial systems, computational methods and emerging
+technologies.
+
+My areas of interest include:
+
+• Computational Finance and Financial Engineering
+• Financial Data Science and Quantitative Analysis
+• FinTech and Digital Financial Services
+• Digital Assets, Blockchain and Cryptocurrency Markets
+• Investment Research and Private Equity
+• Machine Learning Applications in Financial Services
+• Financial Markets and Portfolio Management
+
+RESEARCH & ANALYTICAL APPROACH
+
+My academic and independent research has involved
+investigating financial markets, digital assets,
+inflation hedging, banking performance and investment
+strategies.
+
+I have worked with quantitative and statistical techniques,
+including regression analysis, volatility modelling,
+econometric testing, CAPM-related measures and
+machine-learning approaches.
+
+My technical experience includes Python, Pandas, NumPy,
+Scikit-learn, Google Colab, SPSS, EViews and Excel.
+
+LEADERSHIP & ENTREPRENEURSHIP
+
+Beyond finance and technology, I have experience in
+student leadership, entrepreneurship, creative production,
+fashion choreography, grooming, modelling and event
+direction.
+
+I served as President of the ASTRAUS Club and Vice
+President of the Cultural Club at MSIT.
+
+I also founded and operated Elegance and Confidence,
+a grooming and pageant-preparation venture.
+
+These experiences have given me opportunities to work
+across different industries, manage creative projects,
+coordinate teams and communicate with people from
+varied backgrounds.
+
+WHAT I AM EXPLORING
+
+I am interested in opportunities where financial knowledge,
+analytical thinking and technology come together,
+particularly in FinTech, financial data analysis,
+investment research, computational finance and
+emerging financial technologies.
+
+I enjoy approaching problems from different perspectives
+and combining technical understanding with commercial
+awareness.`
+
+],
+
+
+/* ==========================================================
+   EDUCATION
+========================================================== */
+
+education: [
+
+"Academic journey & campus leadership",
+
+`MSc FINTECH & FINANCE
+
+University of Greenwich
+September 2024 – January 2026
+Distinction | 78%
+
+MAIN MODULES
+
+• Crypto Assets
+• Machine Learning in FinTech
+• Financial Engineering & Machine Learning
+• FinTech Banking
+• FinTech Exchange
+• Research Methods
+
+ACADEMIC LEARNINGS
+
+Developed an understanding of digital asset markets,
+blockchain-based financial systems, machine-learning
+applications in financial services and quantitative finance.
+
+Explored financial engineering techniques, financial
+institutions and exchanges, and research methodologies
+for investigating financial markets.
+
+BACHELOR OF TECHNOLOGY
+
+Computer Science & Business Systems
+MAKAUT | 2020–2024
+CGPA: 8.9 | First Class
+
+MAIN SUBJECT AREAS
+
+• Computer Programming
+• Data Structures and Algorithms
+• Database Management Systems
+• Artificial Intelligence
+• Machine Learning
+• Cloud Computing
+• Mobile Computing
+• Computer Networks
+• Software Engineering
+• Financial Management
+• Business Strategy
+• Research Methodology
+
+ACADEMIC LEARNINGS
+
+Developed a technical foundation in computer science,
+programming concepts, database systems, cloud technologies
+and artificial intelligence.
+
+The interdisciplinary curriculum also introduced
+financial management, business strategy and research
+methodologies, connecting technical knowledge with
+business applications.
+
+BACHELOR OF ARTS
+
+Political Science
+Swami Vivekanand Subharti University | 2021–2024
+First Division
+
+Major: Political Science
+Minor: Hindi
+
+MAIN SUBJECT AREAS
+
+• Political Theory
+• Indian Government and Politics
+• Comparative Politics
+• International Relations
+• Geopolitics
+• Public Administration
+• India's Foreign Policy
+• Indian Constitution
+• History of Indian National Movement
+• History of Indian Culture
+• Ancient World Civilisation
+• The United Nations
+
+ACADEMIC LEARNINGS
+
+Studied political institutions, governance, international
+relations, foreign policy and geopolitical developments.
+
+Developed an understanding of how political institutions,
+international affairs and economic relationships influence
+global systems.
+
+CAMPUS LEADERSHIP
+
+PRESIDENT — ASTRAUS CLUB, MSIT
+
+Led a student club focused on dance, modelling and
+performance activities, contributing to student
+participation and creative initiatives.
+
+VICE PRESIDENT — CULTURAL CLUB, MSIT
+
+Supported cultural activities, student engagement
+and event coordination, contributing to campus
+cultural initiatives.`
+
+],
+
+
+/* ==========================================================
+   FINANCE
+========================================================== */
+
+finance: [
+
+"Finance & technology",
+
+`My professional and academic experience combines
+financial analysis, data processing, investment research
+and technology-driven problem-solving.
+
+AREAS OF EXPERIENCE
+
+• Financial data analysis
+• Investment research
+• Private equity insights
+• Financial modelling
+• Credit-risk analysis
+• Cryptocurrency research
+• Quantitative finance
+• Portfolio analysis
+
+Research and project work includes UK inflation-hedge
+analysis, cryptocurrency portfolio modelling,
+banking analysis and credit-risk classification.
+
+My career interests include FinTech, financial data
+analysis, investment research, private equity and
+computational finance.`
+
+],
+
+
+/* ==========================================================
+   CREATIVE EXPERIENCE
+========================================================== */
+
+creative: [
+
+"Creative, media & pageantry",
+
+`My creative work has covered fashion production,
+runway choreography, grooming, pageant preparation,
+hosting and show direction.
+
+LAVISTYLE PRODUCTION
+Fashion & Ramp Walk Choreographer
+August 2022 – August 2024
+
+Choreographed ramp walks and fashion-show sequences,
+helping shape the flow, presentation and stage movement
+of shows.
+
+ELEGANCE AND CONFIDENCE
+Founder & Official Groomer
+December 2021 – May 2025
+
+Founded and ran my own grooming and pageant-preparation
+company, operating both online and offline.
+
+Trained and groomed participants for pageants, worked
+on presentation and stage confidence, and choreographed
+shows.
+
+CROWN TIMES
+Host & Show Director
+February 2022 – April 2024
+
+Hosted events and took on show-direction responsibilities,
+coordinating the presentation and flow of productions.
+
+MODELLING & PAGEANTRY
+Model and Pageant Queen
+
+Five years of modelling and pageantry experience.
+
+Worked as a model, walked for multiple designers and
+participated in online and in-person pageant competitions,
+winning several pageant titles and shows.
+
+SKILLS DEVELOPED
+
+• Stage presence
+• Public speaking
+• Creative direction
+• Fashion choreography
+• Grooming and presentation
+• Event coordination
+• Team communication
+• Entrepreneurial management`
+
+],
+
+
+/* ==========================================================
+   RESEARCH
+========================================================== */
+
+research: [
+
+"Research lab",
+
+`My research interests span computational finance,
+financial markets, digital assets, banking analysis,
+corporate responsibility and emerging financial systems.
+
+SELECTED RESEARCH
+
+• Gold vs Bitcoin as Inflation Hedges: Evidence from the UK
+• Corporate Social Responsibility Reporting
+• Lloyds Bank Stock Volatility Forecasting
+• Profitability Analysis of Lloyds Banking Group
+• M-Pesa and UK Market Entry
+• Tokenised Initial Public Offerings Through DeFi
+• Volatility-Based Cryptocurrency Portfolio Management
+• JPMorgan Chase: Performance, Valuation & ESG
+
+My work combines financial theory, quantitative methods,
+statistical analysis and technology-based approaches.
+
+Open each research project to explore its research question,
+methodology and findings.`
+
+],
+
+
+/* ==========================================================
+   INTERNSHIPS
+========================================================== */
+
+training: [
+
+"Internships & training",
+
+`EXTERNSCLUB PVT LTD
+Intern
+July – August 2023
+
+COINCENT.AI
+Intern
+September – November 2022
+
+COINCENT
+Machine Learning Trainee
+September – November 2022
+
+Worked on machine-learning projects, including
+Random Forest models for credit-risk classification.
+
+ACADEMOR
+Internship Trainee
+August – November 2022
+
+These early experiences helped build practical
+understanding of technology, machine learning,
+professional workflows and project-based learning.`
+
+],
+
+
+/* ==========================================================
+   PROFESSIONAL EXPERIENCE
+========================================================== */
+
+balprada: [
+
+"Data Analyst · Balprada Infrastructure",
+
+`Processed and analysed 1,000+ financial data entries
+using Python (Pandas, NumPy) and Excel, achieving
+98% accuracy across 10+ client accounts.
+
+Automated financial reporting and client communication
+using Python-based backend scripts.
+
+KEY ACHIEVEMENTS
+
+• Improved data-processing efficiency by 35%.
+• Reduced reporting errors by 30%.
+• Worked across 50+ client records.
+
+TECHNOLOGIES
+
+Python, Pandas, NumPy and Excel.`
+
+],
+
+
+pei: [
+
+"Insights Analyst · Private Equity Insights",
+
+`Analysed 300+ companies and conference attendees
+using LinkedIn profiles and company filings.
+
+Screened business models and turnover to classify
+targets into LP, GP or SP categories and identify
+potential investment prospects.
+
+RESPONSIBILITIES
+
+• Company and market research.
+• Investment prospect screening.
+• Business model analysis.
+• Stakeholder communication.
+• Email outreach and follow-up.
+• Excel-based tracking systems.
+
+Developed experience in investment research,
+business intelligence and professional communication.`
+
+],
+
+
+tuition: [
+
+"English Teacher · Prime Tuition",
+
+`Teach English and Verbal Reasoning to students across
+primary year groups, including those preparing for
+11+, 12+ and 13+ entrance examinations.
+
+KEY ACHIEVEMENT
+
+85% STUDENT SUCCESS RATE
+
+Helped 85% of my students successfully clear their
+11+ examinations and secure entry into grammar schools.
+
+TEACHING & RESPONSIBILITIES
+
+• Deliver tailored English and Verbal Reasoning lessons.
+• Prepare students for grammar-school entrance examinations.
+• Develop vocabulary, comprehension and analytical skills.
+• Create structured lesson plans based on individual needs.
+• Monitor progress and identify learning gaps.
+• Adapt teaching methods to improve student performance.
+• Develop examination confidence and critical thinking.
+
+PEER MENTORSHIP
+
+Developed a peer-mentorship programme connecting
+students who needed additional support with
+high-achieving students.
+
+The role has strengthened my communication, mentoring,
+planning and interpersonal skills while allowing me
+to contribute to measurable student outcomes.`
+
+],
+
+
+/* ==========================================================
+   CREATIVE PROFESSIONAL EXPERIENCE
+========================================================== */
+
+lavistyle: [
+
+"Fashion & Ramp Walk Choreographer · Lavistyle Production",
+
+`August 2022 – August 2024.
+
+Choreographed ramp walks and fashion-show sequences.
+
+Worked on runway movement, formations, transitions
+and the overall presentation of performers.
+
+The role combined creative planning with practical
+show preparation and coordination.`
+
+],
+
+
+elegance: [
+
+"Founder & Official Groomer · Elegance and Confidence",
+
+`December 2021 – May 2025.
+
+Founded and ran Elegance and Confidence as my own
+grooming and pageant-preparation company, operating
+both online and offline.
+
+Trained and groomed participants for pageants,
+helping them prepare their presentation, confidence
+and stage presence.
+
+I also choreographed shows and supported participants
+through their preparation.
+
+This was an entrepreneurial role as well as a creative
+one. I was responsible for building the service,
+working with participants and delivering grooming
+and show-preparation activities.`
+
+],
+
+
+crown: [
+
+"Host & Show Director · Crown Times",
+
+`February 2022 – April 2024.
+
+Hosted events and worked on show direction,
+helping shape the running order, stage presentation
+and audience-facing parts of productions.
+
+The role involved public speaking, coordination
+and keeping the event experience organised
+and engaging.`
+
+],
+
+
+pageant: [
+
+"Model & Pageant Queen",
+
+`Five years of modelling and pageantry experience.
+
+Worked as a model and walked for multiple designers
+across fashion and runway events.
+
+Competed in both online and in-person pageant shows
+and won several pageant titles and competitions.
+
+Developed runway presentation, stage confidence,
+adaptability, public communication and the ability
+to represent designers and pageant platforms.`
+
+],
+
+
+/* ==========================================================
+   INTERNSHIPS
+========================================================== */
+
+coincent: [
+
+"Coincent · Machine Learning Trainee",
+
+`Worked on machine-learning projects involving
+credit-risk and loan-default prediction.
+
+Built Random Forest models on a dataset of 100,000+
+loan records, achieving 92% classification accuracy.
+
+The profile also includes training machine-learning
+models using Google Colab.`
+
+],
+
+
+coincentai: [
+
+"Coincent.ai · Intern",
+
+`September – November 2022.
+
+Internship experience in technology and project-based
+learning.`
+
+],
+
+
+externs: [
+
+"Externsclub · Intern",
+
+`July – August 2023.
+
+Professional internship experience involving
+practical project work and workplace learning.`
+
+],
+
+
+academor: [
+
+"Academor · Internship Trainee",
+
+`August – November 2022.
+
+Training and internship experience focused on
+developing practical technical knowledge.`
+
+],
+
+
+/* ==========================================================
+   RESEARCH PROJECTS
+========================================================== */
+
+goldbitcoin: [
+
+"Gold vs Bitcoin as Inflation Hedges: Evidence from the UK",
+
+`RESEARCH PERIOD
+January 2011 – July 2025.
+
+RESEARCH QUESTION
+
+Can gold, Bitcoin and a diversified cryptocurrency
+basket protect investors against inflation in the UK?
+
+DATA & METHODOLOGY
+
+Monthly observations were used to examine gold,
+Bitcoin and a cryptocurrency basket against UK
+inflation, with market context from the FTSE 100
+and three-month gilt yields.
+
+The analysis covered three market periods:
+
+• 2011–2015
+• 2016–2020
+• 2021–July 2025
+
+METHODS
+
+• Augmented Dickey-Fuller stationarity testing
+• Regression analysis
+• Volatility analysis
+• CAPM-related measures
+• Comparative market analysis
+
+TOOLS
+
+Python, Google Colab, SPSS, EViews,
+Excel and Yahoo Finance data.
+
+KEY FINDINGS
+
+GOLD
+
+Gold showed more consistent and moderate
+inflation-hedging characteristics, although
+its performance varied across market periods.
+
+BITCOIN
+
+Bitcoin's hedging behaviour was conditional
+and highly volatile across market regimes.
+It was not a dependable safe haven.
+
+CRYPTOCURRENCY BASKET
+
+A diversified crypto basket offered exposure
+across digital assets but did not eliminate
+substantial downside risk.
+
+OVERALL CONCLUSION
+
+Gold demonstrated more consistent inflation
+protection, while Bitcoin's potential as an
+inflation hedge remained dependent on market
+conditions and investment horizons.
+
+PUBLICATION
+
+Zenodo research paper:
+https://zenodo.org/records/23886295`
+
+],
+
+
+csr: [
+
+"Corporate Social Responsibility Reporting",
+
+`A literature review examining corporate and
+environmental disclosure practices.
+
+RESEARCH FOCUS
+
+• Corporate accountability.
+• Environmental reporting.
+• Stakeholder relationships.
+• Transparency and disclosure.
+• Reporting standards.
+• Corporate reputation and growth.
+
+KEY FINDINGS
+
+The research explores how transparent CSR reporting
+can support stakeholder trust and accountability,
+while recognising that disclosure quality and
+consistency influence its usefulness.`
+
+],
+
+
+lloydsvol: [
+
+"Lloyds Bank Stock Volatility Forecasting",
+
+`Examined historical return profiles and conditional
+stock volatility of Lloyds Banking Group.
+
+METHODOLOGY
+
+GARCH(1,1) modelling approaches were used to
+investigate volatility clustering and conditional
+variance across out-of-sample periods.
+
+KEY FINDINGS
+
+The analysis focused on the persistence of volatility
+and the usefulness of GARCH modelling in understanding
+changes in financial market risk.`
+
+],
+
+
+lloydsprofit: [
+
+"Profitability Analysis of Lloyds Banking Group",
+
+`Comparative peer assessment of Lloyds Banking Group
+using key banking performance indicators.
+
+ANALYTICAL FRAMEWORK
+
+• Return on Equity (ROE)
+• Return on Assets (ROA)
+• Net Interest Margin (NIM)
+• Banking-sector profitability
+• Technology implementation
+• AI and DeFi developments
+
+KEY FINDINGS
+
+The project examined how profitability indicators
+can be used to assess banking performance and
+considered the potential operational implications
+of emerging financial technologies.`
+
+],
+
+
+mpesa: [
+
+"M-Pesa: Exploring UK Market Entry",
+
+`Evaluated expansion opportunities and competitive
+barriers associated with introducing mobile
+financial services into the UK payments market.
+
+RESEARCH FOCUS
+
+• Digital payment ecosystems.
+• Market-entry strategy.
+• Competitive landscape.
+• Consumer adoption.
+• Financial inclusion.
+• Regulatory considerations.
+
+KEY FINDINGS
+
+The project explored the importance of market
+positioning, local payment infrastructure,
+consumer behaviour and regulatory adaptation
+when entering an established financial market.`
+
+],
+
+
+ipo: [
+
+"Tokenised Initial Public Offerings Through DeFi",
+
+`Explored the potential of blockchain technology
+and decentralised finance in transforming
+traditional capital-market fundraising.
+
+RESEARCH FOCUS
+
+• Asset tokenisation.
+• Smart contracts.
+• Decentralised finance.
+• Regulatory compliance.
+• Liquidity creation.
+• Digital capital markets.
+
+KEY FINDINGS
+
+Tokenisation can potentially improve accessibility
+and fractional ownership, although regulatory
+compliance, investor protection and liquidity
+remain important challenges.`
+
+],
+
+
+cryptoportfolio: [
+
+"Volatility-Based Cryptocurrency Portfolio Management",
+
+`Developed a simulated digital-asset portfolio
+model using volatility-based allocation techniques.
+
+METHODOLOGY
+
+• Conditional variance estimation.
+• Inverse-volatility weighting.
+• Portfolio diversification.
+• Risk-adjusted performance.
+• Sharpe ratio optimisation.
+
+KEY FINDINGS
+
+The project investigated how volatility-based
+weighting can adjust asset exposure according
+to observed risk.
+
+It also examined the trade-off between portfolio
+diversification, risk concentration and returns.`
+
+],
+
+
+jpm: [
+
+"JPMorgan Chase: Performance, Valuation & ESG",
+
+`Investigated multi-year operational and financial
+performance of JPMorgan Chase.
+
+RESEARCH FOCUS
+
+• Financial statement analysis.
+• Dividend Discount Model valuation.
+• Banking performance.
+• ESG policies.
+• Corporate sustainability.
+• Strategic integration.
+
+KEY FINDINGS
+
+The project examined the relationship between
+financial performance, valuation assumptions
+and the integration of environmental, social
+and governance considerations.`
+
+]
+
+};
+
+
+/* ==========================================================
+   MODAL FUNCTION
+========================================================== */
+
+function openModal(key) {
+
+const d = details[key];
+
+if (!d) return;
+
+document.getElementById("modal-kicker").textContent = d[0];
+
+document.getElementById("modal-title").textContent = d[0];
+
+const body = document.getElementById("modal-body");
+
+body.textContent = d[1];
+
+const urlMatch = d[1].match(/https:\/\/[^\s]+/);
+
+if (urlMatch) {
+
+const link = document.createElement("a");
+
+link.href = urlMatch[0];
+
+link.target = "_blank";
+
+link.rel = "noopener noreferrer";
+
+link.textContent = "Read the published research ↗";
+
+body.appendChild(document.createElement("br"));
+
+body.appendChild(link);
+
+}
+
+document.getElementById("modal").classList.add("open");
+
+document.body.style.overflow = "hidden";
+
+}
+
+
+/* ==========================================================
+   CLOSE MODAL
+========================================================== */
+
+function closeModal() {
+
+document.getElementById("modal").classList.remove("open");
+
+document.body.style.overflow = "";
+
+}
+
+
+/* ==========================================================
+   KEYBOARD SUPPORT
+========================================================== */
+
+document.addEventListener("keydown", e => {
+
+if (e.key === "Escape") closeModal();
+
+});
+
+
+/* ==========================================================
+   MOBILE NAVIGATION
+========================================================== */
+
+document.querySelectorAll(".navlinks a").forEach(a => {
+
+a.addEventListener("click", () => {
+
+document.getElementById("navlinks").classList.remove("show");
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
